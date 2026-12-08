@@ -1,0 +1,20 @@
+# 编译产物
+challenges/**/ret2text
+challenges/**/ret2shellcode
+challenges/**/ret2shellcode_rwx
+challenges/**/ret2syscall
+challenges/**/ret2libc1
+challenges/**/ret2libc2
+challenges/**/ret2libc3
+challenges/**/ret2dlresolve
+*.o
+*.out
+
+# 崩溃转储与 Python 缓存
+core.[0-9]*
+__pycache__/
+*.pyc
+
+# 运行期证据（可由脚本重新生成，不纳入开源版本控制；本地留存于工作区）
+evidence_runs/
+**/evidence/*.log
