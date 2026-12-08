@@ -1,0 +1,4 @@
+sample,file_size_bytes,load_segment_count,sum_p_filesz_bytes,sum_p_memsz_bytes
+ret2dlresolve,18196,4,2160,2164
+ret2libc3,18192,4,2160,2164
+ret2syscall,711852,4,636007,639391

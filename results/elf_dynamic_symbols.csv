@@ -1,0 +1,5 @@
+sample,named_dynamic_symbols,defined_in_file,undefined_symbols,dt_needed_entries
+ret2dlresolve,7,1,6,1
+ret2libc3,7,1,6,1
+ret2text,8,1,7,1
+ret2syscall,,,,0

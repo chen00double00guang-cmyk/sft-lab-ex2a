@@ -1,0 +1,8 @@
+case,attempts,passed
+ret2text,5,5
+ret2shellcode,5,5
+ret2syscall,5,5
+ret2libc1,5,5
+ret2libc2,5,5
+ret2libc3,5,5
+ret2dlresolve,5,5
